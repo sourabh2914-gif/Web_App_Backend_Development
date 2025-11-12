@@ -1,0 +1,20 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import "tailwindcss";
+/* Custom utilities (small, safe additions) */
+.app-max {
+  max-width: 1100px;
+}
+.card-shadow {
+  box-shadow: 0 6px 18px rgba(13, 17, 23, 0.08);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* center container helper */
+.center-screen {
+  min-height: 100vh;
+}
